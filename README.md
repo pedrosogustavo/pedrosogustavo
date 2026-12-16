@@ -4,7 +4,7 @@ I'm a Brazilian Python developer focused on automation and data. I build scripts
 
 Below you'll find links to my projects.
 
-📫 Open to freelance work: [your email]
+📫 Open to freelance work: pedroso.v.h.gustavo@gmail.com
 <!--
 **pedrosogustavo/pedrosogustavo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
