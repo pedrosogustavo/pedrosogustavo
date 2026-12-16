@@ -1,5 +1,10 @@
-## Hi there 👋
+## Hi! I'm Gustavo Pedroso 👋
 
+I'm a Brazilian Python developer focused on automation and data. I build scripts that save time by handling repetitive tasks.
+
+Below you'll find links to my projects.
+
+📫 Open to freelance work: [your email]
 <!--
 **pedrosogustavo/pedrosogustavo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
